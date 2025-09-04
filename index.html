@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #deb878;
+
+        }
+        h1 {
+          
+            text-align: center;
+            text-decoration: underline;
+            text-transform: capitalize;
+        }
+          .carousel-container {
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         height: 300px;
+      }
+  .myslides {
+         display: none;
+         max-height: 100%;
+         max-width: 100%;
+      }
+
+    </style>
+</head>
+<body>
+       <h1>My Favorite Places</h1>
+   <div class="carousel-container">
+      <img class="myslides" src="https://images.unsplash.com/photo-1601087132511-d73542d639b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800" alt="Mountain">
+      <img class="myslides" src="https://images.unsplash.com/photo-1520986606214-8b456906c813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800" alt="Forest">
+      <img class="myslides" src="https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800" alt="Beach">
+    </div>
+    <script>
+         let slideIndex = 0;
+      showSlides();
+      function showSlides() {
+         const slides = document.getElementsByClassName("myslides");
+         for (let i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+         }
+         slideIndex++;
+         if (slideIndex > slides.length) {
+            slideIndex = 1;
+         }
+         slides[slideIndex - 1].style.display = "block";
+         setTimeout(showSlides, 3000);
+      }
+
+
+      
+  </script>
+
+    
+  </body>
+</html>
